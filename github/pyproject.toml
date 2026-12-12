@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Phlo GitHub stats demo"
 requires-python = ">=3.11"
 dependencies = [
-    "phlo==0.10.0",
+    "phlo==0.20.0",
     "phlo-core-plugins",
     "phlo-dagster",
     "phlo-dlt",

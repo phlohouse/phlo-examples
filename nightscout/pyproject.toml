@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Phlo glucose monitoring demo - Nightscout CGM data lakehouse"
 requires-python = ">=3.11"
 dependencies = [
-    "phlo==0.10.0",
+    "phlo==0.20.0",
     "phlo-core-plugins",
     "phlo-dagster",
     "phlo-dlt",
