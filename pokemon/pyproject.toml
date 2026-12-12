@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Pokemon data lakehouse powered by PokeAPI"
 requires-python = ">=3.11"
 dependencies = [
-    "phlo==0.10.0",
+    "phlo==0.20.0",
     "phlo-core-plugins",
     "phlo-dagster",
     "phlo-dlt",
