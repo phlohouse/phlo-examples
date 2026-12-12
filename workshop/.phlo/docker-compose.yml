@@ -5,7 +5,7 @@
 
 services:
   postgres-volume-setup:
-    image: alpine:3.20
+    image: alpine:3.25
     restart: 'no'
     user: 0:0
     volumes:
