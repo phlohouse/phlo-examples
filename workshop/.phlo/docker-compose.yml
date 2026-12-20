@@ -69,7 +69,7 @@ services:
       timeout: 5s
       retries: 10
   alloy:
-    image: grafana/alloy:v1.4.2
+    image: grafana/alloy:v1.23.0
     profiles:
     - observability
     restart: unless-stopped
