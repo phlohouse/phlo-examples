@@ -251,7 +251,7 @@ services:
       retries: 10
       start_period: 120s
   traefik:
-    image: traefik:v3.3
+    image: traefik:v3.8
     profiles:
     - proxy
     restart: unless-stopped
