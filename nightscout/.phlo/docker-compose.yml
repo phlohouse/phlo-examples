@@ -69,7 +69,7 @@ services:
       timeout: 5s
       retries: 10
   postgres:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     labels:
       phlo.metrics.enabled: 'false'
