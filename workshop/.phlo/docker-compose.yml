@@ -270,7 +270,7 @@ services:
     - --entrypoints.web.address=:80
     - --api.dashboard=true
   postgres:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     labels:
       phlo.metrics.enabled: 'false'
